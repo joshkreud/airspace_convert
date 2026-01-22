@@ -1,3 +1,5 @@
+"""CLI Script to convert .wpt waypoint files to OpenAir airspace zone format."""
+
 import logging
 from pathlib import Path
 
